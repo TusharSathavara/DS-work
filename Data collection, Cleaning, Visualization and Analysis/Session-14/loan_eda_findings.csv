@@ -1,0 +1,6 @@
+finding,evidence,interpretation
+Strongest numerical correlation with defaulted,credit_score: r=-0.237,Feature with strongest absolute linear correlation with default status.
+Employment group with highest default rate,Salaried: 0.127,Highest observed default proportion among employment groups.
+City tier with highest default rate,Tier 2: 0.134,Highest observed default proportion among city tiers.
+Applicants with credit score below 650,504 applicants,Generation rule adds 0.15 to default probability below this threshold.
+Applicants with loan above 10 times monthly income,322 applicants,Generation rule adds 0.10 to default probability when this condition is true.
