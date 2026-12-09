@@ -1,6 +1,6 @@
-# SQL Module — Assignments & Projects
+# SQL Module — Assignments, Projects & Assessment
 
-This repository folder contains all 18 hands-on sessions for the **SQL** module, covering database design, querying, joins, subqueries, CTEs, window functions, Python + SQLite integration, and end-to-end analytics projects (MySQL & SQLite).
+This repository folder contains all 18 hands-on sessions and the **M4-A1 Assessment** for the **SQL** module, covering database design, querying, joins, subqueries, CTEs, window functions, Python + SQLite integration, data visualization, and end-to-end analytics projects (MySQL & SQLite).
 
 ## Sessions Overview
 
@@ -25,6 +25,15 @@ This repository folder contains all 18 hands-on sessions for the **SQL** module,
 | [Session-17](./Session-17) | SQL Project — HR Analysis | `make_hr_seed.py`, `hr_seed.sql`, `hr_insights.sql` |
 | [Session-18](./Session-18) | Interview Questions + Final Revision | `make_gym_seed.py`, `gym_seed.sql`, `gym_interview.sql` |
 
+## Assessment (`M4-A1`)
+
+| Section | Focus | Key Files |
+| :--- | :--- | :--- |
+| [Section A](./Assessment/Section%20A) | Concept Application | `Section_A_Concept_Application.md`, `section_a_q1_pandas.py`–`q6.sql`, `section_a_eda_plots.png` |
+| [Section B](./Assessment/Section%20B) | Practical Coding Tasks | `task1_numpy_analysis.py`–`task4_sql_performance.py`, `food_delivery.db`, `food_delivery_dashboard.png`, `restaurant_performance_report.csv` |
+| [Section C](./Assessment/Section%20C) | Mini Capstone Project | `food_delivery_app.py`, `food_delivery.db`, `section_c_charts.png`, `food_delivery_report.xlsx` |
+| [Section D](./Assessment/Section%20D) | AI-Augmented Learning | `setup_section_d_db.py`, `orders.db`, `step1_ai_original.py`, `step2_corrected_solution.py`, `top3_restaurants_rating.png`, `Section_D_AIAugmented_Learning.md` |
+
 ## Tech Stack
-- **Databases:** MySQL (`Session-2` to `Session-14`, `Session-17`, `Session-18`), SQLite (`Session-15`, `Session-16`)
-- **Python Libraries:** `pandas`, `numpy`, `sqlite3`
+- **Databases:** MySQL (`Session-2` to `Session-14`, `Session-17`, `Session-18`), SQLite (`Session-15`, `Session-16`, `Assessment`)
+- **Python Libraries:** `pandas`, `numpy`, `sqlite3`, `matplotlib`, `seaborn`, `openpyxl`, `tabulate`
