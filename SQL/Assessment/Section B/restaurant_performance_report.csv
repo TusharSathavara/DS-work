@@ -1,0 +1,11 @@
+restaurant_id,restaurant_name,category,city,total_orders,total_revenue,avg_rating,revenue_rank
+9,Kathiyawadi Kitchen,Gujarati,Rajkot,8,3817.8,4.24,1
+2,Biryani House,Biryani,Surat,8,3573.71,4.05,2
+5,Burger Barn,Fast Food,Rajkot,7,2894.34,4.19,3
+3,Pizza Corner,Pizza,Vadodara,3,1424.72,3.97,4
+4,Wok Express,Chinese,Ahmedabad,2,1321.19,4.55,5
+7,Dosa Plaza,South Indian,Ahmedabad,4,1241.08,3.75,6
+1,Spice Route,North Indian,Ahmedabad,2,892.71,3.9,7
+6,Sweet Treats,Desserts,Surat,2,773.99,4.05,8
+8,Tandoor Junction,North Indian,Vadodara,2,440.27,3.95,9
+10,Chai & Snacks,Cafe,Surat,2,435.27,3.95,10
