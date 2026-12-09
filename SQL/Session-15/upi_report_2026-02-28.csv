@@ -1,0 +1,6 @@
+merchant_category,transactions,total_success_amount_inr,flagged_count
+Bills,13,106255,1
+Food,15,150936,1
+Fuel,10,70992,1
+Groceries,17,236125,5
+Recharge,13,164529,2
